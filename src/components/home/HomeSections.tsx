@@ -52,7 +52,7 @@ export const HomeWorks = () => {
                 {t('coilLead')}
               </span>
               <span className="specs" style={{ display: 'block' }}>
-                {t('coilNew')} · {COIL.version} · {COIL.platform}
+                {t('coilNew')} · {COIL.platform}
               </span>
             </span>
             <span className="cbtn sm">{t('coilCta')}</span>

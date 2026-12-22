@@ -15,7 +15,6 @@ export type Work = {
 
 export const COIL = {
   href: 'https://coil.win/',
-  version: 'v0.3.0',
   platform: 'macOS · Apple Silicon',
   sleep: '/images/projects/coil-sleep.png',
   awake: '/images/projects/coil-awake.png'

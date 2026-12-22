@@ -14,9 +14,7 @@ export const CoilBanner = () => {
         <h2>Coil</h2>
         <div>
           <p className="lead">{t('coilLead')}</p>
-          <p className="specs">
-            {COIL.version} · {COIL.platform}
-          </p>
+          <p className="specs">{COIL.platform}</p>
         </div>
         <span className="cbtn sm">{t('coilCta')}</span>
       </div>
